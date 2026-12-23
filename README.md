@@ -2,7 +2,7 @@
 
 The phone app for ADS BOT, a little desk robot. Plug the bot into your phone and it dances to the music your phone plays. The app also has every setting of the bot, a remote for its menu and games, and gives it the time and the weather.
 
-## [Download for Android (version 1.3)](https://github.com/maiushi/adsbot/raw/main/Adsbot-1.3.apk)
+## [Download for Android (version 1.6)](https://github.com/maiushi/adsbot/raw/main/Adsbot-1.6.apk)
 
 1. Tap the link above, then open the file. If Android asks, allow your browser to install apps.
 2. Plug the bot into the phone and pick **Adsbot**.
