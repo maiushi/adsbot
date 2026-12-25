@@ -20,4 +20,9 @@ Closing the window does not stop it, so the bot can keep dancing. **Stop Adsbot*
 
 Needs Windows 10 (version 2004 or newer) or Windows 11.
 
+## Guides (PDF)
+
+- [Quick guide](https://github.com/maiushi/adsbot/raw/main/ADS-BOT-quick-guide.pdf), 4 pages: setup, keys, menu and games. Start here.
+- [Complete guide](https://github.com/maiushi/adsbot/raw/main/ADS-BOT-complete-guide.pdf), 15 pages: everything the bot and the app can do, and what to do when something is wrong.
+
 Font: Raleway, SIL Open Font License.
